@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms & Interactivity</title>
+    <link rel="stylesheet" href="interactivity.css">
+</head>
+<body>
+
+    <nav class="menu">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li class="dropdown">
+                <a href="#">Portfolio</a>
+                <div class="dropdown-content">
+                    <a href="#">Photos</a>
+                    <a href="#">Videos</a>
+                    <a href="#">Art</a>
+                </div>
+            </li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <form class="signup-form">
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label for="comments">Comments:</label>
+            <textarea id="comments" rows="4" placeholder="Write your comments here..."></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+
+</body>
+</html>

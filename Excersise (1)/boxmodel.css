@@ -1,0 +1,21 @@
+*{
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    margin: 15px;
+    padding: 10px;
+    border: 2px solid pink;
+    width: 350px;
+    height: 200px;
+    background-color: blue;
+}
+
+#mini-box{
+    margin: 10px auto;
+    padding: 5px;
+    border-style: dashed darkgreen;
+    width: 250px;
+    height: 80px;
+    outline: 2px solid orange;
+}

@@ -1,0 +1,15 @@
+*{
+    font-family: Arial, sans-serif;
+}
+
+div{
+    background-color: blanchedalmond;
+    padding: 10px;
+}
+
+#special{
+    border: 2px solid purple;
+    margin: 15px 0;
+}
+/* Comment: This is a CSS comment explaining the universal selector */
+/* Comment: The div selector styles the background and padding */

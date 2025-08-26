@@ -1,0 +1,50 @@
+* {
+    font-family: Arial, sans-serif;
+}
+body {
+    margin: 20px;
+}
+
+.main p {
+    color: #333;
+}
+
+.main > h2 {
+    color: #2c3e50;
+    position: relative;
+}
+
+.main > h2::before {
+    content: "★ ";
+    color: gold;
+    font-size: 1.2em;
+}
+
+.main > h2 + p {
+    font-style: italic;
+}
+
+.lead ~ p {
+    margin-top: 15px;
+}
+
+div span:first-child {
+    font-weight: bold;
+}
+
+div span:nth-child(even) {
+    color: #e74c3c;
+}
+
+input[type="text"] {
+    border: 2px solid #ccc;
+    padding: 5px;
+}
+
+input[type="password"]:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+/* Comment: Using combinators to control style based on element relationships */
+/* Comment: Pseudo-classes and pseudo-elements help target specific parts or states of elements */

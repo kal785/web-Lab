@@ -1,0 +1,51 @@
+* {
+    font-family: Arial, sans-serif;
+}
+body {
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+.banner {
+    background-image: url('https://via.placeholder.com/800x200');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 20px;
+    text-align: center;
+    color: white;
+}
+
+.banner h1 {
+    font-size: 2.5em;
+}
+
+.banner h1 i {
+    color: #ff4d4d; 
+    margin-right: 10px;
+}
+
+.banner-text {
+    opacity: 0.8; 
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 2px solid #ccc;
+}
+
+.dimmed {
+    opacity: 0.5; 
+}
+
+/* Comment: Opacity is used for subtle emphasis and mood in the banner text */
+/* Comment: Flexbox ensures the gallery stays responsive and centered */

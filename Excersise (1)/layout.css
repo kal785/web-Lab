@@ -1,0 +1,57 @@
+*{
+    font-family: Arial, sans-serif;
+   
+}
+body{
+     margin: 0;
+}
+
+.top-bar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: brown;
+    color: bisque;
+    padding: 10px;
+    z-index:  1000;;
+
+}
+.main-content{
+    max-width: 900px;
+    margin: 70px auto 20px auto;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.flex-section{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    position: relative;
+}
+.item{
+    display: block;
+    background-color: lightgray;
+    padding: 20px;
+    width: 120px;
+    text-align: center;
+}
+.highlight{
+    position: absolute;
+    z-index: 2;
+    background-color: gold;
+    transform: translateY(-50px);
+}
+.sidebar{
+    float: left;
+    width: 150px;
+    background-color: lightblue;
+    padding: 10px;
+    margin-right: 15px;
+}
+.clear-content{
+    clear: both;
+    margin-top: 20px;
+}
+/* cnkds */
+/* ckdsofu9 */
